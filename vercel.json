@@ -1,1 +1,1 @@
-{"redirects":[{"source":"/:path*","destination":"https://aline-marouvo.pages.dev/:path*","permanent":false}]}
+{"redirects":[{"source":"/","destination":"https://aline-marouvo.pages.dev/","permanent":false},{"source":"/:path*","destination":"https://aline-marouvo.pages.dev/:path*","permanent":false}]}
